@@ -75,22 +75,22 @@ Uygulamayı başlatmak için:
 
 Uygulama Expo EAS Build kullanılarak derlenmiştir.
 
-- Sürüm: 1.0.0
+- Sürüm: 1.0.1
 - Build profili: preview
 - Platform: Android
 - Test: Android telefona kuruldu ve çalıştırıldı
 
-[Android APK dosyasını indir](https://github.com/Muazswis/bsm447-odev-B231210577/releases/download/v1.0.0/B231210577_Ghibli_Arsivi.apk)
+[Android APK dosyasını indir](https://github.com/Muazswis/bsm447-odev-B231210577/releases/download/v1.0.1/B231210577_Ghibli_Arsivi.apk)
 
 ## Tanıtım Videosu
 
 Film listesi, film detayı, favoriler ve tema değiştirme işlemlerini gösteren 60 saniyeden kısa ekran kaydıdır.
 
-[Tanıtım videosunu indir](https://github.com/Muazswis/bsm447-odev-B231210577/releases/download/v1.0.0/B231210577_Tanitim.mp4)
+[Tanıtım videosunu indir](https://github.com/Muazswis/bsm447-odev-B231210577/releases/download/v1.0.1/B231210577_Tanitim.mp4)
 
 ## GitHub Release
 
-[Uygulamanın v1.0.0 sürümü](https://github.com/Muazswis/bsm447-odev-B231210577/releases/tag/v1.0.0)
+[Uygulamanın v1.0.1 sürümü](https://github.com/Muazswis/bsm447-odev-B231210577/releases/tag/v1.0.1)
 
 ## GitHub Deposu
 
