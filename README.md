@@ -15,7 +15,7 @@ BSM447 Mobil Uygulama Geliştirme - Dönem Projesi
 
 Ghibli Arşivi, React Native ve Expo kullanılarak geliştirilen mobil film arşivi uygulamasıdır.
 
-Studio Ghibli API üzerinden filmler alınır ve 2000 yılı ve öncesinde yayımlananlar listelenir.
+Studio Ghibli API üzerinden film verileri alınır ve 2000 yılı ve öncesinde yayımlanan filmler listelenir.
 
 ## Uygulama Özellikleri
 
@@ -49,29 +49,40 @@ https://ghibliapi.vercel.app/films
 
 ## Ekran Görüntüleri
 
-Aşağıdaki üç görsel, Android cihazda çalışan uygulamadan doğrudan alınmış gerçek ekran görüntüleridir.
+Aşağıdaki ekran görüntüleri Android telefonda çalışan Ghibli Arşivi uygulamasından alınmıştır.
 
-### Film Listesi
-
-![Film Listesi](screenshots/liste.png)
-
-### Film Detayı
-
-![Film Detayı](screenshots/detay.png)
-
-### Kaydedilenler
-
-![Kaydedilenler](screenshots/kaydedilenler.png)
+<table>
+  <tr>
+    <th align="center">🎬 Film Listesi</th>
+    <th align="center">📋 Film Detayı</th>
+    <th align="center">⭐ Favorilerim</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/liste.png" width="190" alt="Film Listesi">
+    </td>
+    <td align="center">
+      <img src="screenshots/detay.png" width="190" alt="Film Detayı">
+    </td>
+    <td align="center">
+      <img src="screenshots/kaydedilenler.png" width="190" alt="Favorilerim">
+    </td>
+  </tr>
+</table>
 
 ## Kurulum
 
 Bağımlılıkları yüklemek için:
 
-    npm install
+```bash
+npm install
+```
 
 Uygulamayı başlatmak için:
 
-    npx expo start
+```bash
+npx expo start
+```
 
 ## Android APK
 
