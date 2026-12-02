@@ -49,6 +49,8 @@ https://ghibliapi.vercel.app/films
 
 ## Ekran Görüntüleri
 
+Aşağıdaki üç görsel, Android cihazda çalışan uygulamadan doğrudan alınmış gerçek ekran görüntüleridir.
+
 ### Film Listesi
 
 ![Film Listesi](screenshots/liste.png)
